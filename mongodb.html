@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOCUMENT CITY — MongoDB Story Game | YellowFlash Data Analyst Games</title>
+<meta name="description" content="விளையாடிக்கிட்டே MongoDB basics கத்துக்கோங்க. 20 levels story game.">
+<link rel="stylesheet" href="assets/game.css">
+</head>
+<body class="theme-mongodb">
+<div class="wrap">
+  <div class="topbar"><a id="home-link" href="index.html">← Home</a>
+  <div class="logo">Yellow<span>Flash</span> Games</div>
+  <button class="btn secondary" id="lang-btn">English</button></div>
+
+  <div class="game-head"><div><h1 id="game-title">DOCUMENT CITY — MongoDB Story Game</h1><p id="game-sub"></p></div></div>
+  <div class="stats"><span class="stat" id="stat-level"></span><span class="stat" id="stat-xp"></span><span class="stat" id="stat-stars"></span></div>
+  <div class="progress"><div id="progress-bar"></div></div>
+  <div class="skillmap" id="skillmap"></div>
+
+  <section class="panel" id="onboarding"></section>
+
+  <section class="panel hidden" id="level-box">
+    <h2 id="level-title"></h2>
+    <p class="story" id="story"></p>
+    <p class="task" id="task"></p>
+    <pre class="data" id="data"></pre>
+    <label id="type-label" for="answer-input"></label>
+    <textarea id="answer-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type here..."></textarea>
+    <div class="actions">
+      <button class="btn" id="check-btn"></button>
+      <button class="btn secondary hidden" id="show-btn"></button>
+      <button class="btn secondary" id="hint-btn"></button>
+      <button class="btn hidden" id="next-btn"></button>
+      <span id="attempts"></span>
+    </div>
+    <div class="feedback" id="feedback"></div>
+    <div class="answer-box" id="answer-box"></div>
+  </section>
+
+  <div class="ad-slot">Ad Space / விளம்பர இடம்<br><small>Reserved — ads will appear here after AdSense approval</small></div>
+
+  <section class="panel" id="congrats"></section>
+  <section class="panel" id="history-box"></section>
+
+  <footer><nav><a href="index.html">Home</a><a href="index.html#learning">Learning</a><a href="index.html#about">About</a><a href="index.html#privacy">Privacy</a><a href="index.html#contact">Contact</a><a href="index.html#terms">Terms</a></nav>
+  <p>YellowFlash Data Analyst Games — விளையாடிக்கிட்டே கத்துக்கோங்க. Learn by playing.</p></footer>
+</div>
+<script src="assets/data-mongodb.js"></script>
+<script src="assets/game.js"></script>
+</body>
+</html>
