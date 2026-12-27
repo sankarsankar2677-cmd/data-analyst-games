@@ -1,7 +1,7 @@
 /* YellowFlash Data Analyst Games — shared engine.
    ANALYTICS (Sankar): paste your Google Analytics 4 Measurement ID below
    (looks like G-XXXXXXXXXX). While empty, NO tracking script loads. */
-var CONFIG = { GA4_MEASUREMENT_ID: "" };
+var CONFIG = { GA4_MEASUREMENT_ID: "G-QNE2LZ75MJ" };
 
 function normalizeAnswer(s) {
   return String(s == null ? "" : s)
